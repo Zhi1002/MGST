@@ -58,7 +58,7 @@ def run(config=None):
     gene_adjacency, gene_mask = build_gene_graph(processed, k=config.gene_knn)
     gene_features = pd.DataFrame(processed.T.dot(gene_pca).astype(float))
     spatial_adjacency, spatial_mask = build_spatial_graph(
-        spatial_coords, radius=config.spatial_radius
+        spatial_coords, radius=config.sr
     )
     spatial_features = positional_encoding(spatial_coords, output_dim=32)
     image_features = extract_image_features(
