@@ -14,7 +14,7 @@ class Config:
     adj_wt: float = 0.3
     neighbor_k: int = 15
     gene_knn: int = 10
-    spatial_radius: float = 350.0
+    sr: float = 350.0
     image_knn: int = 30
     gene_pca_components: int = 400
     image_pca_components: int = 100
